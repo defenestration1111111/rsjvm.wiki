@@ -1,0 +1,212 @@
+### Constants
+- [x] Aconst_null
+- [x] Dconst_0
+- [x] Dconst_1
+- [x] Fconst_0
+- [x] Fconst_1
+- [x] Fconst_2
+- [x] Iconst_m1
+- [x] Iconst_0
+- [x] Iconst_1
+- [x] Iconst_2
+- [x] Iconst_3
+- [x] Iconst_4
+- [x] Iconst_5
+- [x] Lconst_0
+- [x] Lconst_1
+- [ ] Bipush(u8)
+- [ ] Sipush(i16)
+- [ ] Ldc(u8)
+- [ ] Ldc_w(u16)
+- [ ] Ldc2_w(u16)
+
+### Load and Store
+- [ ] Aload(u8)
+- [ ] Aload_0
+- [ ] Aload_1
+- [ ] Aload_2
+- [ ] Aload_3
+- [ ] Astore(u8)
+- [ ] Astore_0
+- [ ] Astore_1
+- [ ] Astore_2
+- [ ] Astore_3
+- [ ] Dload(u8)
+- [ ] Dload_0
+- [ ] Dload_1
+- [ ] Dload_2
+- [ ] Dload_3
+- [ ] Dstore(u8)
+- [ ] Dstore_0
+- [ ] Dstore_1
+- [ ] Dstore_2
+- [ ] Dstore_3
+- [ ] Fload(u8)
+- [ ] Fload_0
+- [ ] Fload_1
+- [ ] Fload_2
+- [ ] Fload_3
+- [ ] Fstore(u8)
+- [ ] Fstore_0
+- [ ] Fstore_1
+- [ ] Fstore_2
+- [ ] Fstore_3
+- [ ] Iload(u8)
+- [ ] Iload_0
+- [ ] Iload_1
+- [ ] Iload_2
+- [ ] Iload_3
+- [ ] Istore(u8)
+- [ ] Istore_0
+- [ ] Istore_1
+- [ ] Istore_2
+- [ ] Istore_3
+- [ ] Lload(u8)
+- [ ] Lload_0
+- [ ] Lload_1
+- [ ] Lload_2
+- [ ] Lload_3
+- [ ] Lstore(u8)
+- [ ] Lstore_0
+- [ ] Lstore_1
+- [ ] Lstore_2
+- [ ] Lstore_3
+
+### Arithmetic and Bitwise
+- [ ] Dadd
+- [ ] Ddiv
+- [ ] Dmul
+- [ ] Dneg
+- [ ] Drem
+- [ ] Dsub
+- [ ] Fadd
+- [ ] Fdiv
+- [ ] Fmul
+- [ ] Fneg
+- [ ] Frem
+- [ ] Fsub
+- [ ] Iadd
+- [x] Iand
+- [ ] Idiv
+- [ ] Imul
+- [ ] Ineg
+- [ ] Irem
+- [ ] Isub
+- [x] Ior
+- [x] Ishl
+- [x] Ishr
+- [x] Iushr
+- [x] Ixor
+- [ ] Ladd
+- [x] Land
+- [ ] Ldiv
+- [ ] Lmul
+- [ ] Lneg
+- [ ] Lrem
+- [ ] Lsub
+- [x] Lor
+- [x] Lshl
+- [x] Lshr
+- [x] Lushr
+- [x] Lxor
+
+### Type Conversion
+- [ ] D2f
+- [ ] D2i
+- [ ] D2l
+- [ ] F2d
+- [ ] F2i
+- [ ] F2l
+- [ ] I2b
+- [ ] I2c
+- [ ] I2d
+- [ ] I2f
+- [ ] I2l
+- [ ] I2s
+- [ ] L2d
+- [ ] L2f
+- [ ] L2i
+
+### Comparisons
+- [ ] Dcmpg
+- [ ] Dcmpl
+- [ ] Fcmpg
+- [ ] Fcmpl
+- [ ] Lcmp
+- [ ] If_acmpeq(u16)
+- [ ] If_acmpne(u16)
+- [ ] If_icmpeq(u16)
+- [ ] If_icmpne(u16)
+- [ ] If_icmplt(u16)
+- [ ] If_icmpge(u16)
+- [ ] If_icmpgt(u16)
+- [ ] If_icmple(u16)
+- [ ] Ifeq(u16)
+- [ ] Ifne(u16)
+- [ ] Iflt(u16)
+- [ ] Ifge(u16)
+- [ ] Ifgt(u16)
+- [ ] Ifle(u16)
+- [ ] Ifnonnull(u16)
+- [ ] Ifnull(u16)
+
+### Method invocation
+- [ ] Invokedynamic(u16)
+- [ ] Invokeinterface(u16, u8)
+- [ ] Invokespecial(u16)
+- [ ] Invokestatic(u16)
+- [ ] Invokevirtual(u16)
+
+### Object and Array
+- [ ] Aaload
+- [ ] Aastore
+- [ ] Anewarray(u16)
+- [ ] Arraylength
+- [ ] Athrow
+- [ ] Baload
+- [ ] Bastore
+- [ ] Caload
+- [ ] Castore
+- [ ] Daload
+- [ ] Dastore
+- [ ] Faload
+- [ ] Fastore
+- [ ] Iaload
+- [ ] Iastore
+- [ ] Laload
+- [ ] Lastore
+- [ ] Saload
+- [ ] Sastore
+- [ ] Checkcast(u16)
+- [ ] Instanceof(u16)
+- [ ] Multianewarray(u16, u8)
+- [ ] New(u16)
+- [ ] Newarray
+
+### Stack operations
+- [ ] Dup
+- [ ] Dup_x1
+- [ ] Dup_x2
+- [ ] Dup_2
+- [ ] Dup2_x1
+- [ ] Dup2_x2
+- [ ] Pop
+- [ ] Pop2
+- [ ] Swap
+
+### Miscellaneous
+- [ ] Getfield(u16)
+- [ ] Getstatic(u16)
+- [ ] Putfield(u16)
+- [ ] Putstatic(u16)
+- [ ] Iinc(u8, i8)
+- [ ] Monitorenter
+- [ ] Monitorexit
+- [ ] Nop
+- [ ] Return
+- [ ] Dreturn
+- [ ] Freturn
+- [ ] Ireturn
+- [ ] Lreturn
+- [ ] Areturn
+- [ ] Wide
