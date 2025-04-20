@@ -14,8 +14,8 @@
 - [x] Iconst_5
 - [x] Lconst_0
 - [x] Lconst_1
-- [ ] Bipush(u8)
-- [ ] Sipush(i16)
+- [x] Bipush(u8)
+- [x] Sipush(u16)
 - [ ] Ldc(u8)
 - [ ] Ldc_w(u16)
 - [ ] Ldc2_w(u16)
