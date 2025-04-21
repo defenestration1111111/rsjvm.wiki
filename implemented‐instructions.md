@@ -89,7 +89,7 @@
 - [x] Iand
 - [x] Idiv
 - [x] Imul
-- [ ] Ineg
+- [x] Ineg
 - [ ] Irem
 - [ ] Isub
 - [x] Ior
@@ -101,7 +101,7 @@
 - [x] Land
 - [x] Ldiv
 - [x] Lmul
-- [ ] Lneg
+- [x] Lneg
 - [ ] Lrem
 - [ ] Lsub
 - [x] Lor
