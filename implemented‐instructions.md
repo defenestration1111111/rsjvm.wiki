@@ -76,13 +76,13 @@
 - [x] Dadd
 - [x] Ddiv
 - [x] Dmul
-- [ ] Dneg
+- [x] Dneg
 - [ ] Drem
 - [ ] Dsub
 - [x] Fadd
 - [x] Fdiv
 - [x] Fmul
-- [ ] Fneg
+- [x] Fneg
 - [ ] Frem
 - [ ] Fsub
 - [x] Iadd
