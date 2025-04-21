@@ -87,7 +87,7 @@
 - [ ] Fsub
 - [x] Iadd
 - [x] Iand
-- [ ] Idiv
+- [x] Idiv
 - [ ] Imul
 - [ ] Ineg
 - [ ] Irem
