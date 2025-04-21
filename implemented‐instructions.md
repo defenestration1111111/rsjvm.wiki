@@ -78,13 +78,13 @@
 - [x] Dmul
 - [x] Dneg
 - [ ] Drem
-- [ ] Dsub
+- [x] Dsub
 - [x] Fadd
 - [x] Fdiv
 - [x] Fmul
 - [x] Fneg
 - [ ] Frem
-- [ ] Fsub
+- [x] Fsub
 - [x] Iadd
 - [x] Iand
 - [x] Idiv
