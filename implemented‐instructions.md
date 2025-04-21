@@ -99,7 +99,7 @@
 - [x] Ixor
 - [x] Ladd
 - [x] Land
-- [ ] Ldiv
+- [x] Ldiv
 - [ ] Lmul
 - [ ] Lneg
 - [ ] Lrem
