@@ -97,7 +97,7 @@
 - [x] Ishr
 - [x] Iushr
 - [x] Ixor
-- [ ] Ladd
+- [x] Ladd
 - [x] Land
 - [ ] Ldiv
 - [ ] Lmul
