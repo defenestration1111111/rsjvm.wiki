@@ -73,19 +73,19 @@
 - [ ] Lstore_3
 
 ### Arithmetic and Bitwise
-- [ ] Dadd
+- [x] Dadd
 - [ ] Ddiv
 - [ ] Dmul
 - [ ] Dneg
 - [ ] Drem
 - [ ] Dsub
-- [ ] Fadd
+- [x] Fadd
 - [ ] Fdiv
 - [ ] Fmul
 - [ ] Fneg
 - [ ] Frem
 - [ ] Fsub
-- [ ] Iadd
+- [x] Iadd
 - [x] Iand
 - [ ] Idiv
 - [ ] Imul
