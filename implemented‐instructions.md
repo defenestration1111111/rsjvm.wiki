@@ -91,7 +91,7 @@
 - [x] Imul
 - [x] Ineg
 - [ ] Irem
-- [ ] Isub
+- [x] Isub
 - [x] Ior
 - [x] Ishl
 - [x] Ishr
@@ -103,7 +103,7 @@
 - [x] Lmul
 - [x] Lneg
 - [ ] Lrem
-- [ ] Lsub
+- [x] Lsub
 - [x] Lor
 - [x] Lshl
 - [x] Lshr
