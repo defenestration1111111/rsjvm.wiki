@@ -75,13 +75,13 @@
 ### Arithmetic and Bitwise
 - [x] Dadd
 - [x] Ddiv
-- [ ] Dmul
+- [x] Dmul
 - [ ] Dneg
 - [ ] Drem
 - [ ] Dsub
 - [x] Fadd
 - [x] Fdiv
-- [ ] Fmul
+- [x] Fmul
 - [ ] Fneg
 - [ ] Frem
 - [ ] Fsub
