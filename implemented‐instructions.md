@@ -90,7 +90,7 @@
 - [x] Idiv
 - [x] Imul
 - [x] Ineg
-- [ ] Irem
+- [x] Irem
 - [x] Isub
 - [x] Ior
 - [x] Ishl
