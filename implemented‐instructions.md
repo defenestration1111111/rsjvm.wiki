@@ -102,7 +102,7 @@
 - [x] Ldiv
 - [x] Lmul
 - [x] Lneg
-- [ ] Lrem
+- [x] Lrem
 - [x] Lsub
 - [x] Lor
 - [x] Lshl
