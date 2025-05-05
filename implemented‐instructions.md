@@ -61,11 +61,11 @@
 - [ ] Istore_1
 - [ ] Istore_2
 - [ ] Istore_3
-- [ ] Lload(u8)
-- [ ] Lload_0
-- [ ] Lload_1
-- [ ] Lload_2
-- [ ] Lload_3
+- [x] Lload(u8)
+- [x] Lload_0
+- [x] Lload_1
+- [x] Lload_2
+- [x] Lload_3
 - [ ] Lstore(u8)
 - [ ] Lstore_0
 - [ ] Lstore_1
