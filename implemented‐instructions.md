@@ -31,11 +31,11 @@
 - [ ] Astore_1
 - [ ] Astore_2
 - [ ] Astore_3
-- [ ] Dload(u8)
-- [ ] Dload_0
-- [ ] Dload_1
-- [ ] Dload_2
-- [ ] Dload_3
+- [x] Dload(u8)
+- [x] Dload_0
+- [x] Dload_1
+- [x] Dload_2
+- [x] Dload_3
 - [ ] Dstore(u8)
 - [ ] Dstore_0
 - [ ] Dstore_1
