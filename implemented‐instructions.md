@@ -41,11 +41,11 @@
 - [ ] Dstore_1
 - [ ] Dstore_2
 - [ ] Dstore_3
-- [ ] Fload(u8)
-- [ ] Fload_0
-- [ ] Fload_1
-- [ ] Fload_2
-- [ ] Fload_3
+- [x] Fload(u8)
+- [x] Fload_0
+- [x] Fload_1
+- [x] Fload_2
+- [x] Fload_3
 - [ ] Fstore(u8)
 - [ ] Fstore_0
 - [ ] Fstore_1
