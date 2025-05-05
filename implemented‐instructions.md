@@ -51,11 +51,11 @@
 - [ ] Fstore_1
 - [ ] Fstore_2
 - [ ] Fstore_3
-- [ ] Iload(u8)
-- [ ] Iload_0
-- [ ] Iload_1
-- [ ] Iload_2
-- [ ] Iload_3
+- [x] Iload(u8)
+- [x] Iload_0
+- [x] Iload_1
+- [x] Iload_2
+- [x] Iload_3
 - [ ] Istore(u8)
 - [ ] Istore_0
 - [ ] Istore_1
