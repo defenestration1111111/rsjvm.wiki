@@ -36,21 +36,21 @@
 - [x] Dload_1
 - [x] Dload_2
 - [x] Dload_3
-- [ ] Dstore(u8)
-- [ ] Dstore_0
-- [ ] Dstore_1
-- [ ] Dstore_2
-- [ ] Dstore_3
+- [x] Dstore(u8)
+- [x] Dstore_0
+- [x] Dstore_1
+- [x] Dstore_2
+- [x] Dstore_3
 - [x] Fload(u8)
 - [x] Fload_0
 - [x] Fload_1
 - [x] Fload_2
 - [x] Fload_3
-- [ ] Fstore(u8)
-- [ ] Fstore_0
-- [ ] Fstore_1
-- [ ] Fstore_2
-- [ ] Fstore_3
+- [x] Fstore(u8)
+- [x] Fstore_0
+- [x] Fstore_1
+- [x] Fstore_2
+- [x] Fstore_3
 - [x] Iload(u8)
 - [x] Iload_0
 - [x] Iload_1
