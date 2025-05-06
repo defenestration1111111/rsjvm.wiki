@@ -56,21 +56,21 @@
 - [x] Iload_1
 - [x] Iload_2
 - [x] Iload_3
-- [ ] Istore(u8)
-- [ ] Istore_0
-- [ ] Istore_1
-- [ ] Istore_2
-- [ ] Istore_3
+- [x] Istore(u8)
+- [x] Istore_0
+- [x] Istore_1
+- [x] Istore_2
+- [x] Istore_3
 - [x] Lload(u8)
 - [x] Lload_0
 - [x] Lload_1
 - [x] Lload_2
 - [x] Lload_3
-- [ ] Lstore(u8)
-- [ ] Lstore_0
-- [ ] Lstore_1
-- [ ] Lstore_2
-- [ ] Lstore_3
+- [x] Lstore(u8)
+- [x] Lstore_0
+- [x] Lstore_1
+- [x] Lstore_2
+- [x] Lstore_3
 
 ### Arithmetic and Bitwise
 - [x] Dadd
