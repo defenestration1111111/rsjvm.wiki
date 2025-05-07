@@ -21,16 +21,16 @@
 - [ ] Ldc2_w(u16)
 
 ### Load and Store
-- [ ] Aload(u8)
-- [ ] Aload_0
-- [ ] Aload_1
-- [ ] Aload_2
-- [ ] Aload_3
-- [ ] Astore(u8)
-- [ ] Astore_0
-- [ ] Astore_1
-- [ ] Astore_2
-- [ ] Astore_3
+- [x] Aload(u8)
+- [x] Aload_0
+- [x] Aload_1
+- [x] Aload_2
+- [x] Aload_3
+- [x] Astore(u8)
+- [x] Astore_0
+- [x] Astore_1
+- [x] Astore_2
+- [x] Astore_3
 - [x] Dload(u8)
 - [x] Dload_0
 - [x] Dload_1
