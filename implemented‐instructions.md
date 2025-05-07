@@ -184,15 +184,15 @@
 - [ ] Newarray
 
 ### Stack operations
-- [ ] Dup
-- [ ] Dup_x1
-- [ ] Dup_x2
-- [ ] Dup_2
-- [ ] Dup2_x1
-- [ ] Dup2_x2
-- [ ] Pop
-- [ ] Pop2
-- [ ] Swap
+- [x] Dup
+- [x] Dup_x1
+- [x] Dup_x2
+- [x] Dup_2
+- [x] Dup2_x1
+- [x] Dup2_x2
+- [x] Pop
+- [x] Pop2
+- [x] Swap
 
 ### Miscellaneous
 - [ ] Getfield(u16)
