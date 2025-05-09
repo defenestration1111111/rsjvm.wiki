@@ -128,11 +128,11 @@
 - [x] L2i
 
 ### Comparisons
-- [ ] Dcmpg
-- [ ] Dcmpl
-- [ ] Fcmpg
-- [ ] Fcmpl
-- [ ] Lcmp
+- [x] Dcmpg
+- [x] Dcmpl
+- [x] Fcmpg
+- [x] Fcmpl
+- [x] Lcmp
 - [ ] If_acmpeq(u16)
 - [ ] If_acmpne(u16)
 - [ ] If_icmpeq(u16)
