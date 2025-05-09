@@ -111,21 +111,21 @@
 - [x] Lxor
 
 ### Type Conversion
-- [ ] D2f
-- [ ] D2i
-- [ ] D2l
-- [ ] F2d
-- [ ] F2i
-- [ ] F2l
-- [ ] I2b
-- [ ] I2c
-- [ ] I2d
-- [ ] I2f
-- [ ] I2l
-- [ ] I2s
-- [ ] L2d
-- [ ] L2f
-- [ ] L2i
+- [x] D2f
+- [x] D2i
+- [x] D2l
+- [x] F2d
+- [x] F2i
+- [x] F2l
+- [x] I2b
+- [x] I2c
+- [x] I2d
+- [x] I2f
+- [x] I2l
+- [x] I2s
+- [x] L2d
+- [x] L2f
+- [x] L2i
 
 ### Comparisons
 - [ ] Dcmpg
