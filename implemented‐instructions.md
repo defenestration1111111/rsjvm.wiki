@@ -133,14 +133,14 @@
 - [x] Fcmpg
 - [x] Fcmpl
 - [x] Lcmp
-- [ ] If_acmpeq(u16)
-- [ ] If_acmpne(u16)
-- [ ] If_icmpeq(u16)
-- [ ] If_icmpne(u16)
-- [ ] If_icmplt(u16)
-- [ ] If_icmpge(u16)
-- [ ] If_icmpgt(u16)
-- [ ] If_icmple(u16)
+- [x] If_acmpeq(u16)
+- [x] If_acmpne(u16)
+- [x] If_icmpeq(u16)
+- [x] If_icmpne(u16)
+- [x] If_icmplt(u16)
+- [x] If_icmpge(u16)
+- [x] If_icmpgt(u16)
+- [x] If_icmple(u16)
 - [ ] Ifeq(u16)
 - [ ] Ifne(u16)
 - [ ] Iflt(u16)
