@@ -147,8 +147,8 @@
 - [x] Ifge(u16)
 - [x] Ifgt(u16)
 - [x] Ifle(u16)
-- [ ] Ifnonnull(u16)
-- [ ] Ifnull(u16)
+- [x] Ifnonnull(u16)
+- [x] Ifnull(u16)
 
 ### Method invocation
 - [ ] Invokedynamic(u16)
