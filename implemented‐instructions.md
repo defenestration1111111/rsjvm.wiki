@@ -181,7 +181,7 @@
 - [ ] Instanceof(u16)
 - [ ] Multianewarray(u16, u8)
 - [ ] New(u16)
-- [ ] Newarray
+- [x] Newarray
 
 ### Stack operations
 - [x] Dup
